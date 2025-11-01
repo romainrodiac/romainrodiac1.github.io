@@ -1,17 +1,16 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Romain Rodiac",
+  title: "Student Engineer in ENSEEIHT",
+  description: "Portfolio website of Romain Rodiac",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "romainrodiac@gmail.com",
+    linkedin: "https://www.linkedin.com/in/romain-rodiac-a8b741388",
+    
   },
   aboutMe:
     "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+  skills: ["Python","Ada","C","Linux","Matlab"],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
@@ -69,23 +68,27 @@ export const siteConfig = {
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "Lycée Ste Marie",
+      degree: "High School Diploma",
+      dateRange: "2020 - 2023",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "Eco-delegate"
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
+      school: "Lycée polyvalent Rouvière",
+      degree: "Preparatory Class",
+      dateRange: "2023-2025",
       achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+        "Eco-delegate"
+      ],
+    },
+    {
+      school: "ENSEEIHT",
+      degree: "Enginner in Computer Science",
+      dateRange: "2025-2028",
+      achievements: [
+        "None.. yet"
       ],
     },
   ],
